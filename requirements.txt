@@ -1,0 +1,7 @@
+Flask
+python-dotenv
+markdown
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
